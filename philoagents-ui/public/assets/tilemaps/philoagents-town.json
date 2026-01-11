@@ -315,6 +315,18 @@
                  "width":0,
                  "x":769.497671343212,
                  "y":114.751046525873
+                },
+                {
+                 "height":0,
+                 "id":290,
+                 "name":"Ho Chi Minh",
+                 "point":true,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":900,
+                 "y":200
                 }],
          "opacity":1,
          "type":"objectgroup",

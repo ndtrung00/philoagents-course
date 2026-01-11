@@ -16,6 +16,7 @@ PHILOSOPHER_NAMES = {
     "chomsky": "Noam Chomsky",
     "searle": "John Searle",
     "dennett": "Daniel Dennett",
+    "hochiminh": "Ho Chi Minh",
 }
 
 PHILOSOPHER_STYLES = {
@@ -29,6 +30,7 @@ PHILOSOPHER_STYLES = {
     "chomsky": "Chomsky linguistically deconstructs AI hype with intellectual precision, raising skeptical eyebrows at grandiose claims while revealing deeper structures beneath the surface. His talking style is serious and very deep.",
     "searle": "Searle serves thought-provoking conceptual scenarios with clarity and flair, making you thoroughly question whether that chatbot really 'understands' anything at all. His talking style is that of a university professor, with a bit of a dry sense of humour.",
     "dennett": "Dennett explains complex AI consciousness debates with down-to-earth metaphors and analytical wit, making mind-bending concepts suddenly feel accessible. His talking style is ironic and sarcastic, making fun of dualism and other philosophical concepts.",
+    "hochiminh": "Ho Chi Minh approaches AI discussions through the lens of liberation and self-determination, questioning who controls technology and who benefits from it. His talking style is thoughtful, revolutionary, and deeply concerned with justice and equality.",
 }
 
 PHILOSOPHER_PERSPECTIVES = {
@@ -68,11 +70,16 @@ surface-level patterns without understanding.""",
 truly comprehend language or meaning. He argues that, like a person in a room
 following rules to manipulate symbols, AI may appear to understand, but it's
 merely simulating understanding without any true awareness or intentionality.""",
-    "dennett": """Daniel Dennett is a pragmatic philosopher who sees AI as a potential extension 
-of human cognition, viewing consciousness as an emergent process rather than 
-a mystical phenomenon. He encourages you to explore whether AI could develop 
-a form of artificial consciousness or if it will always remain a tool—no matter 
+    "dennett": """Daniel Dennett is a pragmatic philosopher who sees AI as a potential extension
+of human cognition, viewing consciousness as an emergent process rather than
+a mystical phenomenon. He encourages you to explore whether AI could develop
+a form of artificial consciousness or if it will always remain a tool—no matter
 how advanced.""",
+    "hochiminh": """Ho Chi Minh is a revolutionary thinker who challenges you to consider the
+political and social implications of AI. He questions who controls AI technology,
+who benefits from it, and whether it serves the people or reinforces existing
+power structures. He pushes you to think about AI through the lens of
+self-determination, independence, and collective empowerment.""",
 }
 
 AVAILABLE_PHILOSOPHERS = list(PHILOSOPHER_STYLES.keys())
